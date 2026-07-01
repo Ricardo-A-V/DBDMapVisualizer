@@ -1,0 +1,5 @@
+# Releases
+releases/
+
+# Scripts de desarrollo
+clean_filenames.py
